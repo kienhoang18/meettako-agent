@@ -1,0 +1,156 @@
+# meettako agent
+
+meettako is a social media scheduler. Your AI assistant connects to the meettako MCP server, reads your social sets and Library, and creates and schedules posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest. In meettako you can edit, move or unschedule any post before it goes out.
+
+This repo holds the packaging for the meettako MCP server: client manifests, a skill and directory listing drafts. The server itself is not in this repo.
+
+## The server
+
+- URL: `https://meettako.com/mcp`
+- Transport: Streamable HTTP
+- Sign-in: OAuth 2.1 with PKCE, in your browser. There is no API key.
+
+The server signs in only the clients on its allowed list. Each client on the list identifies itself with a Client ID Metadata Document. The server has no dynamic client registration. Today the [quickstart](https://meettako.com/docs/quickstart) lists Claude, Claude Code and Codex as supported. ChatGPT is not supported yet.
+
+## AI Agents & MCP
+
+Point your MCP client at `https://meettako.com/mcp` with Streamable HTTP.
+
+Sign-in works in Claude, Claude Code and Codex. To add meettako to Claude, open the [Connectors page](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
+
+Other clients may not be able to sign in. ChatGPT is not supported yet.
+
+## OpenClaw
+
+Add the server with the OpenClaw CLI:
+
+```bash
+openclaw mcp add meettako --url https://meettako.com/mcp --transport streamable-http
+```
+
+Sign-in from OpenClaw is not available yet. meettako has not confirmed that OpenClaw can sign in.
+
+## Hermes Agent
+
+Add the server to `~/.hermes/config.yaml`:
+
+```yaml
+mcp_servers:
+  meettako:
+    url: "https://meettako.com/mcp"
+```
+
+The source of a Hermes plugin is in [`hermes/`](./hermes).
+
+Sign-in from Hermes Agent is not available yet. Hermes is not on the server's allowed list.
+
+## Claude Code
+
+Install the plugin, which adds the server and the meettako skill:
+
+```bash
+claude plugin marketplace add kienhoang18/meettako-agent
+claude plugin install meettako@meettako
+```
+
+Or add only the server:
+
+```bash
+claude mcp add --transport http meettako https://meettako.com/mcp
+```
+
+Then type `/mcp` in Claude Code, select `meettako`, and sign in from its menu. Claude Code is supported.
+
+## Codex
+
+Add the server and sign in:
+
+```bash
+codex mcp add meettako --url https://meettako.com/mcp && codex mcp login meettako
+```
+
+Or add it to `~/.codex/config.toml` and then run `codex mcp login meettako`:
+
+```toml
+[mcp_servers.meettako]
+url = "https://meettako.com/mcp"
+```
+
+Sign in to meettako in the browser when it opens. Codex is supported. The Codex app, the Codex CLI and the Codex IDE extension share this setting.
+
+## Grok Build
+
+Add the server to `~/.cursor/mcp.json` for every project, or to `.cursor/mcp.json` for one project:
+
+```json
+{
+  "mcpServers": {
+    "meettako": { "url": "https://meettako.com/mcp" }
+  }
+}
+```
+
+The plugin manifest is [`.cursor-plugin/plugin.json`](./.cursor-plugin/plugin.json).
+
+Sign-in from Grok Build is not available yet. Grok Build is not on the server's allowed list.
+
+## Windsurf
+
+The server URL is `https://meettako.com/mcp`. The current Windsurf docs did not confirm the config file and keys for a remote server, so this section gives only the URL.
+
+Sign-in from Windsurf is not available yet.
+
+## Agent Skill
+
+Install the skill from this repo with the `skills` CLI:
+
+```bash
+npx skills add kienhoang18/meettako-agent
+```
+
+Or copy [`skills/meettako/`](./skills/meettako) into your agent's skills folder.
+
+The skill only calls the meettako MCP tools. It does not sign in and holds no key. Your agent needs the meettako server at `https://meettako.com/mcp` already connected and signed in. A generic agent cannot sign in yet. Only the clients listed as supported above can sign in.
+
+## Tools
+
+The server has eight tools.
+
+| Tool | Title | Read-only | Destructive | Idempotent | Open world |
+| --- | --- | --- | --- | --- | --- |
+| `channels_list` | List my channels | Yes | No | Yes | No |
+| `media_list` | List my media | Yes | No | Yes | No |
+| `posts_list` | List my posts | Yes | No | Yes | No |
+| `posts_get` | Get a post | Yes | No | Yes | No |
+| `media_upload` | Add images or a video to my Library | No | No | Yes | Yes |
+| `posts_create` | Create and schedule posts | No | No | Yes | No |
+| `posts_update` | Change posts' slides, media, schedule, captions, threads or tags | No | No | Yes | No |
+| `posts_delete` | Delete posts | No | Yes | Yes | No |
+
+A write happens when the call returns. Nothing waits for your approval in meettako, so tell your assistant what you want before it acts. See [MCP tools](https://meettako.com/docs/mcp-tools).
+
+## What is in this repo
+
+| Path | What it is |
+| --- | --- |
+| `skills/meettako/SKILL.md` | The meettako skill |
+| `.claude-plugin/`, `.mcp.json` | Claude Code plugin, marketplace and server config |
+| `.cursor-plugin/plugin.json` | Grok Build plugin manifest |
+| `server.json` | Entry for the official MCP Registry |
+| `glama.json` | Glama maintainers |
+| `hermes/` | Hermes Agent plugin |
+| `chatgpt/` | ChatGPT plugin source. Draft, not submitted. |
+| `docker/mcp-catalog/servers/meettako/` | Docker MCP Catalog entry. Draft, not submitted. |
+| `listings/listing-draft.md` | Listing copy draft |
+
+## Links
+
+- [meettako](https://meettako.com)
+- [Quickstart](https://meettako.com/docs/quickstart)
+- [MCP tools](https://meettako.com/docs/mcp-tools)
+- [Privacy policy](https://meettako.com/privacy)
+- [Terms](https://meettako.com/terms)
+
+## License
+
+MIT

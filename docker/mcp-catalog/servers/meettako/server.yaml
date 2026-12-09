@@ -1,0 +1,19 @@
+# Draft for docker/mcp-registry. Not submitted.
+# The oauth block is left out: Docker's provider and secret values for meettako are not known.
+name: meettako
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - social-media
+    - scheduling
+    - remote
+about:
+  title: meettako
+  description: Create and schedule social media posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest from your AI assistant.
+  icon: https://meettako.com/logo-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://meettako.com/mcp

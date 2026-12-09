@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meettako",
+  "version": "1.0.0",
+  "description": "Create and schedule meettako posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest.",
+  "homepage": "https://meettako.com",
+  "repository": "https://github.com/kienhoang18/meettako-agent",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "tiktok", "instagram"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "meettako",
+        "shortDescription": "Create and schedule social media posts.",
+        "longDescription": "meettako is a social media scheduler. Your assistant reads your social sets and Library, then creates carousels, photo, video and text posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest. A post with a time is scheduled when your assistant creates it. In meettako you can edit, move or unschedule any post before it goes out.",
+        "websiteURL": "https://meettako.com",
+        "privacyPolicyURL": "https://meettako.com/privacy",
+        "termsOfServiceURL": "https://meettako.com/terms",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

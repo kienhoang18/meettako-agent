@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meettako": {
+      "type": "http",
+      "url": "https://meettako.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "meettako",
+  "owner": {
+    "name": "meettako",
+    "url": "https://meettako.com"
+  },
+  "plugins": [
+    {
+      "name": "meettako",
+      "source": "./",
+      "description": "Create and schedule meettako posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest from Claude Code.",
+      "version": "1.0.0"
+    }
+  ]
+}

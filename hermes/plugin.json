@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meettako",
+  "version": "1.0.0",
+  "description": "Create and schedule meettako posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest. Sign-in from Hermes Agent is not available yet.",
+  "author": {
+    "name": "meettako",
+    "url": "https://meettako.com"
+  },
+  "homepage": "https://meettako.com",
+  "repository": "https://github.com/kienhoang18/meettako-agent",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "tiktok", "instagram", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "meettako": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

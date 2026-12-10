@@ -45,7 +45,7 @@ Meettako does not have a self-service page for OAuth clients. Meettako issues th
    https://<your n8n Cloud address>/rest/oauth2-credential/callback
    ```
 
-3. Send the redirect URL to Meettako and ask for a client ID and a client secret. Meettako must register this exact redirect URL for the client. Sign-in fails for a redirect URL that is not registered.
+3. Send the redirect URL to Meettako and ask for a client ID and a client secret. Meettako must register this exact redirect URL for the client. Sign-in fails for a redirect URL that is not registered. Meettako does not accept wildcard or arbitrary redirect URLs.
 4. Enter the **Client ID** and **Client Secret** in the credential.
 5. Select **Connect my account** and approve access in Meettako.
 
@@ -69,7 +69,8 @@ The trigger checks Meettako at the interval you set in **Poll Times**. On the fi
 - **An account without a plan gets HTTP 402 on writes.** The node error says that a plan is required.
 - **There is no Get, Update, or Delete operation.** Edit or delete posts in Meettako.
 - **Create Post is not in this version.** It comes in a later version.
-- **Self-hosted n8n is not supported yet.** This version supports n8n Cloud only.
+- **This version supports n8n Cloud only.** Self-hosted n8n is not supported yet.
+- **The node is awaiting n8n verification.** n8n Cloud installs only verified community nodes, so you can't use this node on n8n Cloud until n8n verifies it.
 
 ## Development
 

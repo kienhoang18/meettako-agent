@@ -96,6 +96,7 @@ meettako adds these requirements. [P 6.2]
 - The account needs an active plan, or every write returns 402. [P 6.2] [P 4.5]
 - The account needs at least one connected channel in a social set. [P 6.2]
 - The reviewer needs public https image URLs to run Create post. [P 6.8]
+- The sample images are 3 meettako images at public https links on meettako.com: TODO: Kiên gửi 3 link ảnh. [K 10/12]
 
 meettako has one dedicated test account on the lowest paid plan, with one Bluesky channel already connected. [K 10/12]
 Kiên creates the test account and assigns its plan. [K 10/12]
@@ -104,6 +105,7 @@ Give the reviewer these notes. [P 6.8]
 
 - A Create post without a schedule time only saves a draft in meettako. [P 6.8] [P 5.0 #7]
 - TikTok only receives the post in its inbox. [P 6.8] [P 4.11e]
+- The test account's only channel is Bluesky, which accepts at most 4 images, so suggested reviewer test cases for Create post use 1 to 4 images. [P 4.11e] [P SV4] [K 10/12]
 
 ## Sample payload
 
@@ -119,8 +121,9 @@ Idempotency-Key: <1 to 200 printable ASCII characters, no spaces>
 	"profileId": "<social set id>",
 	"caption": "Three habits for a calmer morning.",
 	"imageUrls": [
-		"https://example.com/morning-1.jpg",
-		"https://example.com/morning-2.jpg"
+		"TODO: Kiên gửi 3 link ảnh",
+		"TODO: Kiên gửi 3 link ảnh",
+		"TODO: Kiên gửi 3 link ảnh"
 	]
 }
 ```

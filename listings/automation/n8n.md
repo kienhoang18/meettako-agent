@@ -94,6 +94,7 @@ meettako has these requirements for any account that calls the REST API. [P 4.5]
 - The account needs an active plan, or every write returns 402. [P 6.2] [P 4.5]
 - The account needs at least one connected channel in a social set. [P 6.2]
 - The reviewer needs public https image URLs to run Create post. [P 6.8]
+- The sample images are 3 meettako images at public https links on meettako.com: TODO: Kiên gửi 3 link ảnh. [K 10/12]
 
 meettako has one dedicated test account on the lowest paid plan, with one Bluesky channel already connected. [K 10/12]
 Kiên creates the test account and assigns its plan. [K 10/12]
@@ -102,6 +103,7 @@ Give the reviewer these notes. [P 6.8]
 
 - A Create post without a schedule time only saves a draft in meettako. [P 6.8] [P 5.0 #7]
 - TikTok only receives the post in its inbox. [P 6.8] [P 4.11e]
+- The test account's only channel is Bluesky, which accepts at most 4 images, so suggested reviewer test cases for Create post use 1 to 4 images. [P 4.11e] [P SV4] [K 10/12]
 
 ## Sample payload
 
@@ -117,8 +119,9 @@ Idempotency-Key: <1 to 200 printable ASCII characters, no spaces>
 	"profileId": "<social set id>",
 	"caption": "Three habits for a calmer morning.",
 	"imageUrls": [
-		"https://example.com/morning-1.jpg",
-		"https://example.com/morning-2.jpg"
+		"TODO: Kiên gửi 3 link ảnh",
+		"TODO: Kiên gửi 3 link ảnh",
+		"TODO: Kiên gửi 3 link ảnh"
 	]
 }
 ```
@@ -179,9 +182,15 @@ The sources do not specify the list envelope around the posts. [P 4.11c]
 | The package integrates one third-party service. | The node only calls meettako. | [N-verify] [P S2a] |
 | `npx @n8n/scan-community-package` passes. | Not run yet. | [N-verify] [P S2a] |
 
+Kiên decided that the package is n8n-nodes-meettako and its code lives in meettako-agent/integrations/n8n. [K 10/12]
+
 You submit the package for verification in the n8n Creator Portal at https://creators.n8n.io. [N-verify]
 n8n reviews take up to 4 weeks. [N-verify]
 Unverified community nodes run only on self-hosted n8n, not on n8n Cloud. [N-cloud]
+
+## Steps Kiên does himself
+
+- n8n verified submission requires the repo to be public, and making the repo public waits on Kiên's permission. [K 10/12]
 
 ## Open points
 
@@ -193,7 +202,6 @@ Unverified community nodes run only on self-hosted n8n, not on n8n Cloud. [N-clo
 - The sources name no test account requirement for n8n. [N-verify] [AUTH §4 n8n] Ask n8n before submission whether reviewers need a meettako account. [N-gaps]
 - A video walkthrough requirement appears only in a third-party blog and is unconfirmed. [P 6.7] [N-video]
 - The n8n Cloud callback URL is not in the official docs. [AUTH §1 n8n] [P 4.11 redirect]
-- n8n may not accept a package in a subfolder of meettako-agent, and the plan has not confirmed it. [P 6.6]
 - The sources do not specify the response bodies of calls 1 to 7, apart from the error shape and the draft status of call 6. [P 5.0 #6] [P 4.5]
 - How Instagram and Facebook crop a 9:16 image to their 4:5 canvas is unconfirmed. [P 4.11e]
 - Real use needs slices SV1, SV2, and SV4 merged and deployed first. [P order]
@@ -239,7 +247,6 @@ The markers below point to these files.
 | [P S5] | Plan, line 222 | |
 | [P order] | Plan, lines 247-248 | |
 | [P 6.2] | Plan, line 259 | |
-| [P 6.5] | Plan, line 262 | |
 | [P 6.6] | Plan, line 263 | |
 | [P 6.7] | Plan, line 264 | |
 | [P 6.8] | Plan, line 265 | |

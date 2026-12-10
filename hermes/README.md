@@ -2,9 +2,15 @@
 
 This folder is the meettako plugin for Hermes Agent. It has `plugin.json`, `mcp.json` and one skill in [`skills/meettako/`](./skills/meettako). It points Hermes at the meettako MCP server at `https://meettako.com/mcp`.
 
-## Sign-in is not available yet
+## Sign in
 
-The meettako server signs in only the clients on its allowed list. Hermes Agent is not on that list yet, so the plugin cannot sign in today. To use meettako now, use Claude, Claude Code or Codex. See the [quickstart](https://meettako.com/docs/quickstart).
+Hermes Agent is on the meettako server's allowed list. Add the server with OAuth:
+
+```bash
+hermes mcp add meettako --url https://meettako.com/mcp --auth oauth
+```
+
+Sign in to meettako in the browser when it opens. To sign in again later, run `hermes mcp login meettako`. See the [quickstart](https://meettako.com/docs/quickstart).
 
 ## What the plugin does
 

@@ -20,7 +20,7 @@ meettako posts to TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bl
 
 A post with a time is scheduled when your assistant creates it. A time must be at least 20 minutes ahead. Every post appears in Plan in meettako, where you edit, move or unschedule it before it goes out. meettako does not generate images.
 
-You sign in to meettako in your browser with OAuth. There is no API key. Claude, Claude Code and Codex are supported.
+You sign in to meettako in your browser with OAuth. There is no API key. Claude, Claude Code, Codex and Hermes Agent are supported.
 
 ## Categories
 

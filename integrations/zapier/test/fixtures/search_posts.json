@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "profileId": "7c0e7a8e-2f4b-4f7a-9a51-3f0c8b1d2e4f",
+      "id": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+      "caption": "Five tips for better mornings",
+      "status": "draft",
+      "slideCount": 5,
+      "format": "photo_carousel",
+      "channels": [],
+      "postChannels": ["tiktok"],
+      "tags": [],
+      "contentRevision": 1,
+      "createdAt": "2026-12-09T08:00:00Z",
+      "updatedAt": "2026-12-09T08:00:00Z"
+    }
+  ],
+  "page": 0,
+  "pageSize": 10,
+  "total": 1,
+  "hasMore": false
+}

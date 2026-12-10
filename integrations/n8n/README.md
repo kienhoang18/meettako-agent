@@ -32,7 +32,7 @@ n8n Cloud installs only community nodes that n8n has verified. After n8n verifie
 
 ## Credentials
 
-The nodes sign in to Meettako with OAuth2, using the authorization code flow with PKCE. You need a client ID and a client secret from Meettako.
+The nodes sign in to Meettako with OAuth2, using the authorization code flow with PKCE. You need a client ID and a client secret from Meettako. The credential sends the client secret with HTTP Basic authentication (`client_secret_basic`).
 
 ### Get a client ID and secret
 

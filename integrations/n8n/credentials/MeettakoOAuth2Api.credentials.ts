@@ -62,6 +62,8 @@ export class MeettakoOAuth2Api implements ICredentialType {
 			default: OAUTH_RESOURCE,
 		},
 		{
+			// 'header' sends the client secret with HTTP Basic (client_secret_basic), as Meettako
+			// requires for static clients.
 			displayName: 'Authentication',
 			name: 'authentication',
 			type: 'hidden',

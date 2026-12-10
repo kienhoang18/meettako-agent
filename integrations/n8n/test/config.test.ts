@@ -22,6 +22,10 @@ describe('shared/config', () => {
 			scope: 'offline_access meettako:read meettako:write',
 			resourceUrl: config.OAUTH_RESOURCE,
 		});
+		expect(credential.properties.find((p) => p.name === 'authentication')).toMatchObject({
+			type: 'hidden',
+			default: 'header',
+		});
 		expect(credential.test.request).toEqual({ baseURL: config.API_BASE_URL, url: '/me' });
 	});
 });

@@ -177,7 +177,7 @@ The sources do not specify the list envelope around the posts. [P 4.11c]
 | --- | --- | --- |
 | The package name starts with `n8n-nodes-` or `@scope/n8n-nodes-`. | The plan uses n8n-nodes-meettako, which was free on npm on 2026-12-10. | [N-verify] [P 4.9] [P 6.6] |
 | The package has the keyword `n8n-community-node-package`. | Not built yet. | [N-verify] [P status] |
-| The package is MIT, in a public GitHub repo, and its npm repo URL and author match that repo. | meettako-agent is public and MIT. The repo is already public (MIT), which meets n8n's verification requirement. | [N-verify] [P 4.7] [GH 10/12] |
+| The package is MIT, in a public GitHub repo, and its npm repo URL and author match that repo. | meettako-agent is public and MIT, which meets n8n's verification requirement. | [N-verify] [P 4.7] [GH 10/12] |
 | The package has no runtime dependencies. | Slice S2a plans none. | [N-verify] [P S2a] |
 | GitHub Actions publishes the package with provenance. | Slice S5 plans the workflow. | [N-verify] [P S5] |
 | The package has an English README with an example workflow and auth steps. | Slice S2a plans the README. | [N-verify] [P S2a] |

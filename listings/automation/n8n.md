@@ -192,7 +192,7 @@ Unverified community nodes run only on self-hosted n8n, not on n8n Cloud. [N-clo
 
 ## Steps Kiên does himself
 
-- n8n verified submission requires the repo to be public, and making the repo public waits on Kiên's permission. [K 10/12]
+- The repo is already public (MIT), which meets n8n's verification requirement. [GH 10/12]
 
 ## Open points
 
@@ -265,3 +265,4 @@ The markers below point to these files.
 | [L-url] | [listings/listing-draft.md](../listing-draft.md), lines 35-41 | |
 | [LOGO] | [chatgpt/assets/logo.png](../../chatgpt/assets/logo.png), a 512 x 512 PNG | |
 | [K 10/12] | Kiên's decision via Chief of Staff, 10/12/2026 | |
+| [GH 10/12] | `gh repo view kienhoang18/meettako-agent`, 10/12/2026: PUBLIC, MIT | |

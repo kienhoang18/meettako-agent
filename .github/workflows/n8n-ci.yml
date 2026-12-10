@@ -1,0 +1,48 @@
+name: n8n node CI
+
+on:
+  pull_request:
+    paths:
+      - 'integrations/n8n/**'
+      - '.github/workflows/n8n-ci.yml'
+  push:
+    paths:
+      - 'integrations/n8n/**'
+      - '.github/workflows/n8n-ci.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: n8n-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: integrations/n8n
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: integrations/n8n/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build
+
+      - name: Test
+        run: npm test
+
+      - name: Scan community package
+        run: npx --yes @n8n/scan-community-package .

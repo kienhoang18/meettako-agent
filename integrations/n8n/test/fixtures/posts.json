@@ -1,0 +1,63 @@
+{
+	"items": [
+		{
+			"id": "c3d4e5f6-a7b8-4c9d-8e0f-1a2b3c4d5e6f",
+			"profileId": "3f8b6c1e-2d4a-4b7e-9c1f-5a6d7e8f9a0b",
+			"caption": "Croissants are back on Friday",
+			"status": "scheduled",
+			"createdAt": "2026-12-09T09:00:00Z",
+			"updatedAt": "2026-12-09T09:05:00Z",
+			"scheduledAt": "2026-12-12T07:00:00Z",
+			"timeZone": "Asia/Ho_Chi_Minh",
+			"slideCount": 3,
+			"postChannels": ["tiktok", "instagram"],
+			"tags": [],
+			"contentRevision": 4,
+			"channels": [
+				{ "platform": "tiktok", "status": "scheduled", "scheduledFor": "2026-12-12T07:00:00Z" },
+				{ "platform": "instagram", "status": "scheduled", "scheduledFor": "2026-12-12T07:00:00Z" }
+			]
+		},
+		{
+			"id": "b2c3d4e5-f6a7-4b8c-9d0e-f1a2b3c4d5e6",
+			"profileId": "3f8b6c1e-2d4a-4b7e-9c1f-5a6d7e8f9a0b",
+			"caption": "Sourdough class sign-ups are open",
+			"status": "scheduled",
+			"createdAt": "2026-12-08T09:00:00Z",
+			"updatedAt": "2026-12-08T09:00:00Z",
+			"scheduledAt": "2026-12-11T07:00:00Z",
+			"slideCount": 1,
+			"postChannels": ["tiktok"],
+			"tags": [],
+			"contentRevision": 1,
+			"channels": [
+				{ "platform": "tiktok", "status": "scheduled", "scheduledFor": "2026-12-11T07:00:00Z" }
+			]
+		},
+		{
+			"id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+			"profileId": "3f8b6c1e-2d4a-4b7e-9c1f-5a6d7e8f9a0b",
+			"caption": "Our first post",
+			"status": "posted",
+			"createdAt": "2026-12-01T09:00:00Z",
+			"updatedAt": "2026-12-02T07:01:00Z",
+			"scheduledAt": "2026-12-02T07:00:00Z",
+			"slideCount": 2,
+			"postChannels": ["tiktok"],
+			"tags": [],
+			"contentRevision": 2,
+			"channels": [
+				{
+					"platform": "tiktok",
+					"status": "published",
+					"postUrl": "https://www.tiktok.com/@bakery/video/7400000000000000000",
+					"postedAt": "2026-12-02T07:01:00Z"
+				}
+			]
+		}
+	],
+	"page": 0,
+	"pageSize": 100,
+	"total": 3,
+	"hasMore": false
+}

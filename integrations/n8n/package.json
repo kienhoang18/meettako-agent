@@ -1,0 +1,58 @@
+{
+	"name": "n8n-nodes-meettako",
+	"version": "0.1.0",
+	"description": "n8n nodes for Meettako: list social sets, find posts, and trigger on new scheduled or published posts",
+	"license": "MIT",
+	"homepage": "https://github.com/kienhoang18/meettako-agent/tree/main/integrations/n8n#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"meettako",
+		"social media",
+		"scheduling"
+	],
+	"author": {
+		"name": "Kien Hoang",
+		"email": "96105399+kreddevils18@users.noreply.github.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/kienhoang18/meettako-agent.git",
+		"directory": "integrations/n8n"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "vitest run",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/MeettakoOAuth2Api.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Meettako/Meettako.node.js",
+			"dist/nodes/MeettakoTrigger/MeettakoTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.4",
+		"eslint": "9.32.0",
+		"n8n-workflow": "3.5.2",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2",
+		"vitest": "5.1.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

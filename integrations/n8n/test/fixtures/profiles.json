@@ -1,0 +1,46 @@
+{
+	"items": [
+		{
+			"id": "3f8b6c1e-2d4a-4b7e-9c1f-5a6d7e8f9a0b",
+			"name": "Bakery",
+			"handle": "bakery",
+			"createdAt": "2026-10-01T08:00:00Z",
+			"timeZone": "Asia/Ho_Chi_Minh",
+			"postingTimes": [],
+			"postingTimesDefault": true,
+			"connections": [
+				{
+					"platform": "tiktok",
+					"username": "bakery",
+					"access": "full",
+					"needsReconnect": false,
+					"pickedForNewPosts": true
+				},
+				{
+					"platform": "instagram",
+					"username": "bakery.ig",
+					"access": "full",
+					"needsReconnect": false,
+					"pickedForNewPosts": true
+				},
+				{
+					"platform": "x",
+					"username": "bakery_x",
+					"access": "full",
+					"needsReconnect": false,
+					"pickedForNewPosts": false
+				}
+			]
+		},
+		{
+			"id": "7c2e9a4b-1f3d-4e6a-8b5c-0d9e8f7a6b5c",
+			"name": "Side project",
+			"createdAt": "2026-11-12T10:30:00Z",
+			"timeZone": "UTC",
+			"postingTimes": [],
+			"postingTimesDefault": true,
+			"connections": []
+		}
+	],
+	"platforms": []
+}

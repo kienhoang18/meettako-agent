@@ -80,6 +80,7 @@ The n8n user enters the client ID and client secret in the node's OAuth2 credent
 The generic n8n OAuth2 credential does not register a client automatically. [AUTH §1 n8n]
 The scopes are `offline_access`, `meettako:read`, and `meettako:write`. [P 5.0]
 The n8n callback URL has the form `https://<your n8n domain>/rest/oauth2-credential/callback`. [AUTH §1 n8n]
+Wave 1 supports n8n Cloud only; self-hosted n8n is not supported yet and comes later. [K 10/12]
 The triggers poll, because meettako sends no outgoing webhooks. [P 4.11a] [P 4.4]
 n8n uses polling triggers for services that do not support webhooks. [AUTH §3 n8n]
 
@@ -191,7 +192,6 @@ Unverified community nodes run only on self-hosted n8n, not on n8n Cloud. [N-clo
 - n8n's logo rules are not in the sources. [N-verify]
 - The sources name no test account requirement for n8n. [N-verify] [AUTH §4 n8n] Ask n8n before submission whether reviewers need a meettako account. [N-gaps]
 - A video walkthrough requirement appears only in a third-party blog and is unconfirmed. [P 6.7] [N-video]
-- Each self-hosted n8n has its own callback domain, so one pre-registered client cannot cover all of them. [P 6.5] [AUTH §1 n8n] The plan proposes that wave 1 commits only to n8n Cloud and rejects wildcard redirect URIs. [P 6.5] Kiên has to confirm. [P 6.5]
 - The n8n Cloud callback URL is not in the official docs. [AUTH §1 n8n] [P 4.11 redirect]
 - n8n may not accept a package in a subfolder of meettako-agent, and the plan has not confirmed it. [P 6.6]
 - The sources do not specify the response bodies of calls 1 to 7, apart from the error shape and the draft status of call 6. [P 5.0 #6] [P 4.5]

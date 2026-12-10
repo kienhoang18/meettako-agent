@@ -80,7 +80,9 @@ The n8n user enters the client ID and client secret in the node's OAuth2 credent
 The generic n8n OAuth2 credential does not register a client automatically. [AUTH §1 n8n]
 The scopes are `offline_access`, `meettako:read`, and `meettako:write`. [P 5.0]
 The n8n callback URL has the form `https://<your n8n domain>/rest/oauth2-credential/callback`. [AUTH §1 n8n]
+OAuth does not accept arbitrary or wildcard redirect URIs. [K 10/12]
 Wave 1 supports n8n Cloud only; self-hosted n8n is not supported yet and comes later. [K 10/12]
+The node is awaiting n8n verification, so it cannot be used on n8n Cloud until n8n verifies it. [N-cloud] [K 10/12]
 The triggers poll, because meettako sends no outgoing webhooks. [P 4.11a] [P 4.4]
 n8n uses polling triggers for services that do not support webhooks. [AUTH §3 n8n]
 

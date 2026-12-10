@@ -10,15 +10,15 @@ This repo holds the packaging for the meettako MCP server: client manifests, a s
 - Transport: Streamable HTTP
 - Sign-in: OAuth 2.1 with PKCE, in your browser. There is no API key.
 
-The server signs in only the clients on its allowed list. Each client on the list identifies itself with a Client ID Metadata Document. The server has no dynamic client registration. Today the [quickstart](https://meettako.com/docs/quickstart) lists Claude, Claude Code and Codex as supported. ChatGPT is not supported yet.
+The server signs in clients in two ways. A client on its allowed list identifies itself with a Client ID Metadata Document. A client without one can register itself with dynamic client registration. The [quickstart](https://meettako.com/docs/quickstart) lists Claude, Claude Code, Codex and Hermes Agent as supported. ChatGPT is not supported yet.
 
 ## AI Agents & MCP
 
 Point your MCP client at `https://meettako.com/mcp` with Streamable HTTP.
 
-Sign-in works in Claude, Claude Code and Codex. To add meettako to Claude, open the [Connectors page](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
+Sign-in works in Claude, Claude Code, Codex and Hermes Agent. To add meettako to Claude, open the [Connectors page](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
 
-Other clients may not be able to sign in. ChatGPT is not supported yet.
+Other clients can register themselves, but meettako has not tested sign-in from them. ChatGPT is not supported yet.
 
 ## OpenClaw
 
@@ -28,21 +28,28 @@ Add the server with the OpenClaw CLI:
 openclaw mcp add meettako --url https://meettako.com/mcp --transport streamable-http
 ```
 
-Sign-in from OpenClaw is not available yet. meettako has not confirmed that OpenClaw can sign in.
+meettako has not tested sign-in from OpenClaw.
 
 ## Hermes Agent
 
-Add the server to `~/.hermes/config.yaml`:
+Add the server and sign in:
+
+```bash
+hermes mcp add meettako --url https://meettako.com/mcp --auth oauth
+```
+
+Or add it to `~/.hermes/config.yaml`:
 
 ```yaml
 mcp_servers:
   meettako:
     url: "https://meettako.com/mcp"
+    auth: oauth
 ```
 
-The source of a Hermes plugin is in [`hermes/`](./hermes).
+Sign in to meettako in the browser when it opens. To sign in again later, run `hermes mcp login meettako`. Hermes Agent is supported.
 
-Sign-in from Hermes Agent is not available yet. Hermes is not on the server's allowed list.
+The source of a Hermes plugin is in [`hermes/`](./hermes).
 
 ## Claude Code
 
@@ -92,7 +99,7 @@ Add the server to `~/.cursor/mcp.json` for every project, or to `.cursor/mcp.jso
 
 The plugin manifest is [`.cursor-plugin/plugin.json`](./.cursor-plugin/plugin.json).
 
-Sign-in from Grok Build is not available yet. Grok Build is not on the server's allowed list.
+meettako has not tested sign-in from Grok Build.
 
 ## Windsurf
 
@@ -110,7 +117,7 @@ npx skills add kienhoang18/meettako-agent
 
 Or copy [`skills/meettako/`](./skills/meettako) into your agent's skills folder.
 
-The skill only calls the meettako MCP tools. It does not sign in and holds no key. Your agent needs the meettako server at `https://meettako.com/mcp` already connected and signed in. A generic agent cannot sign in yet. Only the clients listed as supported above can sign in.
+The skill only calls the meettako MCP tools. It does not sign in and holds no key. Your agent needs the meettako server at `https://meettako.com/mcp` already connected and signed in. Claude, Claude Code, Codex and Hermes Agent are supported. Other agents can register themselves, but meettako has not tested sign-in from them.
 
 ## Tools
 

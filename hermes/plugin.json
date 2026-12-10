@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "meettako",
   "version": "1.0.0",
-  "description": "Create and schedule meettako posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest. Sign-in from Hermes Agent is not available yet.",
+  "description": "Create and schedule meettako posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest.",
   "author": {
     "name": "meettako",
     "url": "https://meettako.com"

@@ -16,7 +16,9 @@ Paste the values in the **Value** column into the Zapier publish form. [Z-flow]
 | Support email | hello@meettako.com | [P 4.8] [L-url] |
 | Logo | [logo.png](../../chatgpt/assets/logo.png), a 512 x 512 PNG | [P 4.8] [LOGO] |
 | Proposed categories | Productivity, Marketing, Social media | [L-cat] [P 4.8] |
-| Admin email, proposed | hello@meettako.com | [P 6.1] [Z-pub] |
+| Admin email | hello@meettako.com | [P 6.1] [Z-pub] [K 10/12] |
+
+Kiên chose hello@meettako.com as the admin email on 10/12/2026. [K 10/12]
 
 The short description has no link and does not name the platform, as Zapier requires. [Z-pub]
 
@@ -95,8 +97,8 @@ meettako adds these requirements. [P 6.2]
 - The account needs at least one connected channel in a social set. [P 6.2]
 - The reviewer needs public https image URLs to run Create post. [P 6.8]
 
-The plan proposes that Kiên grants a free, non-expiring plan to this one test account. [P 6.2]
-This proposal is open, and the billing decision belongs to Kiên. [P 6.2]
+meettako has one dedicated test account on the lowest paid plan, with one Bluesky channel already connected. [K 10/12]
+Kiên creates the test account and assigns its plan. [K 10/12]
 
 Give the reviewer these notes. [P 6.8]
 
@@ -170,10 +172,10 @@ The sources do not specify the list envelope around the posts. [P 4.11c]
 
 | Requirement | meettako status | Source |
 | --- | --- | --- |
-| At least one admin has an email on the app's domain. | The plan proposes hello@meettako.com. | [Z-pub] [P 6.1] |
-| The app has launched publicly, not invite-only or beta. | Not confirmed. | [Z-pub] [P 6.3] |
+| At least one admin has an email on the app's domain. | Kiên chose hello@meettako.com on 10/12/2026. | [Z-pub] [P 6.1] [K 10/12] |
+| The app has launched publicly, not invite-only or beta. | Confirmed by Kiên, 10/12/2026: anyone can sign up and pay at https://meettako.com. meettako.com is the sign-up page. | [Z-pub] [P 6.3] [K 10/12] |
 | The API has clear docs, and the form links them. | meettako has no public REST docs page today. Slice S7 plans one. | [Z-pub] [P 4.8] [P S7] |
-| Every endpoint, auth included, uses HTTPS. | Open. The OAuth endpoints are under `/api/auth` on `WEB_URL`, and `/api/v1` is on `API_URL`. The public site is https://meettako.com, but no source states the scheme of `API_URL` or `WEB_URL`. | [Z-pub] [P 5.0] [P 4.11 origin] [L-url] |
+| Every endpoint, auth included, uses HTTPS. | Confirmed, Kiên 10/12: OAuth and web are fixed at https://meettako.com, and the API is fixed at https://api.meettako.com. Environment variables only override these for testing. | [Z-pub] [K 10/12] |
 | Each trigger, action, and search has a live Classic Zap with at least one successful run. | Not done. Nothing is built yet. | [Z-pub] [P status] |
 | All visible text is in English. | This draft is in English. | [Z-pub] |
 | The name has no TM, no "app", no "integration", and no Zapier trademark. | The name is meettako. | [Z-pub] [P 4.8] |
@@ -189,10 +191,7 @@ An approved app spends 90 days in Beta. [Z-flow]
 - The spec and research give no character limit for any Zapier listing field. [Z-pub]
 - Zapier's logo format and size rules are not in the sources. [Z-pub]
 - Zapier's naming rules for triggers and actions are not in the research, which only says to follow the conventions. [Z-pub]
-- Someone has to confirm that `API_URL` and `WEB_URL` both use https before submission. [Z-pub] [P 4.11 origin]
 - The API docs link for the form does not exist yet. [P 4.8] [P S7]
-- The free test plan is a billing decision for Kiên. [P 6.2]
-- The admin email and the public launch status need Kiên. [P 6.1] [P 6.3]
 - The Zapier redirect URL appears only after the app is registered, so the OAuth client config gets it later. [AUTH §1] [P 4.11 redirect]
 - The sources do not specify the response bodies of calls 1 to 7, apart from the error shape and the draft status of call 6. [P 5.0 #6] [P 4.5]
 - How Instagram and Facebook crop a 9:16 image to their 4:5 canvas is unconfirmed. [P 4.11e]
@@ -249,3 +248,4 @@ The markers below point to these files.
 | [L-cat] | [listings/listing-draft.md](../listing-draft.md), lines 25-31 | |
 | [L-url] | [listings/listing-draft.md](../listing-draft.md), lines 35-41 | |
 | [LOGO] | [chatgpt/assets/logo.png](../../chatgpt/assets/logo.png), a 512 x 512 PNG | |
+| [K 10/12] | Kiên's decision via Chief of Staff, 10/12/2026 | |

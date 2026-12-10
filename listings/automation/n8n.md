@@ -94,8 +94,8 @@ meettako has these requirements for any account that calls the REST API. [P 4.5]
 - The account needs at least one connected channel in a social set. [P 6.2]
 - The reviewer needs public https image URLs to run Create post. [P 6.8]
 
-The plan proposes a free, non-expiring plan for one Zapier test account. [P 6.2]
-Whether n8n reviewers get such an account is open, and the billing decision belongs to Kiên. [P 6.2]
+meettako has one dedicated test account on the lowest paid plan, with one Bluesky channel already connected. [K 10/12]
+Kiên creates the test account and assigns its plan. [K 10/12]
 
 Give the reviewer these notes. [P 6.8]
 
@@ -255,3 +255,4 @@ The markers below point to these files.
 | [L-cat] | [listings/listing-draft.md](../listing-draft.md), lines 25-31 | |
 | [L-url] | [listings/listing-draft.md](../listing-draft.md), lines 35-41 | |
 | [LOGO] | [chatgpt/assets/logo.png](../../chatgpt/assets/logo.png), a 512 x 512 PNG | |
+| [K 10/12] | Kiên's decision via Chief of Staff, 10/12/2026 | |

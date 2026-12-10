@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "7c0e7a8e-2f4b-4f7a-9a51-3f0c8b1d2e4f",
+      "name": "My Brand",
+      "handle": "mybrand",
+      "createdAt": "2026-11-01T10:00:00Z",
+      "timeZone": "America/New_York",
+      "postingTimes": [{ "time": "09:00", "days": [1, 2, 3, 4, 5] }],
+      "postingTimesDefault": true,
+      "connections": [
+        {
+          "platform": "tiktok",
+          "username": "mybrand",
+          "access": { "canPost": true, "canReadMetrics": true, "lacksInsights": false },
+          "needsReconnect": false,
+          "pickedForNewPosts": true
+        }
+      ]
+    },
+    {
+      "id": "e4a1c3d2-8b6f-4e0a-b7c9-2d5f1a3e6b80",
+      "name": "Side Project",
+      "createdAt": "2026-11-05T12:00:00Z",
+      "timeZone": "Europe/Berlin",
+      "postingTimes": [{ "time": "18:00", "days": [6, 0] }],
+      "postingTimesDefault": false,
+      "connections": []
+    }
+  ],
+  "platforms": []
+}

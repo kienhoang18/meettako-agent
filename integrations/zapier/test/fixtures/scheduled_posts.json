@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "scheduledAt": "2026-12-14T14:00:00Z",
+      "timeZone": "America/New_York",
+      "profileId": "7c0e7a8e-2f4b-4f7a-9a51-3f0c8b1d2e4f",
+      "id": "9f1d2c3b-4a5e-4f60-8b7a-1c2d3e4f5a6b",
+      "caption": "Winter launch teaser",
+      "status": "scheduled",
+      "slideCount": 4,
+      "format": "photo_carousel",
+      "hook": "Winter is coming",
+      "hookSource": "slide",
+      "channels": [
+        { "platform": "tiktok", "publicationId": "5e6f7a8b-9c0d-4e1f-a2b3-c4d5e6f7a8b9", "status": "scheduled", "source": "schedule", "scheduledFor": "2026-12-14T14:00:00Z" }
+      ],
+      "postChannels": ["tiktok"],
+      "tags": [{ "id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d", "name": "Launch", "tone": "sky" }],
+      "contentRevision": 2,
+      "createdAt": "2026-12-10T09:00:00Z",
+      "updatedAt": "2026-12-10T09:05:00Z"
+    },
+    {
+      "scheduledAt": "2026-12-12T14:00:00Z",
+      "timeZone": "America/New_York",
+      "profileId": "7c0e7a8e-2f4b-4f7a-9a51-3f0c8b1d2e4f",
+      "id": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+      "caption": "Five tips for better mornings",
+      "status": "scheduled",
+      "slideCount": 5,
+      "format": "photo_carousel",
+      "channels": [
+        { "platform": "tiktok", "publicationId": "6f7a8b9c-0d1e-4f2a-b3c4-d5e6f7a8b9c0", "status": "scheduled", "source": "schedule", "scheduledFor": "2026-12-12T14:00:00Z" }
+      ],
+      "postChannels": ["tiktok"],
+      "tags": [],
+      "contentRevision": 1,
+      "createdAt": "2026-12-09T08:00:00Z",
+      "updatedAt": "2026-12-09T08:00:00Z"
+    }
+  ],
+  "page": 0,
+  "pageSize": 100,
+  "total": 2,
+  "hasMore": false
+}

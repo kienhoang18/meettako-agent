@@ -1,5 +1,6 @@
 # Draft for docker/mcp-registry. Not submitted.
-# The oauth block is left out: Docker's provider and secret values for meettako are not known.
+# The oauth block follows task remote-wizard's template. The Docker MCP gateway
+# signs in with dynamic client registration.
 name: meettako
 type: remote
 dynamic:
@@ -11,9 +12,13 @@ meta:
     - scheduling
     - remote
 about:
-  title: meettako
+  title: Meettako
   description: Create and schedule social media posts for TikTok, Instagram, Facebook, Threads, YouTube, LinkedIn, X, Bluesky and Pinterest from your AI assistant.
   icon: https://meettako.com/logo-512x512.png
 remote:
   transport_type: streamable-http
   url: https://meettako.com/mcp
+oauth:
+  - provider: meettako
+    secret: meettako.personal_access_token
+    env: MEETTAKO_PERSONAL_ACCESS_TOKEN

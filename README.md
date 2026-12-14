@@ -85,6 +85,18 @@ url = "https://meettako.com/mcp"
 
 Sign in to meettako in the browser when it opens. Codex is supported. The Codex app, the Codex CLI and the Codex IDE extension share this setting.
 
+## Gemini CLI
+
+Install the extension, which adds the server and the meettako skill:
+
+```bash
+gemini extensions install https://github.com/kienhoang18/meettako-agent
+```
+
+Then type `/mcp auth meettako` in Gemini CLI and sign in to meettako in the browser when it opens. The manifest is [`gemini-extension.json`](./gemini-extension.json).
+
+meettako has not tested sign-in from Gemini CLI.
+
 ## Grok Build
 
 Add the server to `~/.cursor/mcp.json` for every project, or to `.cursor/mcp.json` for one project:
@@ -143,6 +155,7 @@ A write happens when the call returns. Nothing waits for your approval in meetta
 | `skills/meettako/SKILL.md` | The meettako skill |
 | `.claude-plugin/`, `.mcp.json` | Claude Code plugin, marketplace and server config |
 | `.cursor-plugin/plugin.json` | Grok Build plugin manifest |
+| `gemini-extension.json` | Gemini CLI extension manifest |
 | `server.json` | Entry for the official MCP Registry |
 | `glama.json` | Glama maintainers |
 | `hermes/` | Hermes Agent plugin |

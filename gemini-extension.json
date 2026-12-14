@@ -1,0 +1,10 @@
+{
+  "name": "meettako",
+  "version": "1.0.0",
+  "description": "Create and schedule social media posts for TikTok, Instagram, X and more from Gemini CLI.",
+  "mcpServers": {
+    "meettako": {
+      "httpUrl": "https://meettako.com/mcp"
+    }
+  }
+}

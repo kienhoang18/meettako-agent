@@ -143,6 +143,7 @@ A write happens when the call returns. Nothing waits for your approval in meetta
 | `skills/meettako/SKILL.md` | The meettako skill |
 | `.claude-plugin/`, `.mcp.json` | Claude Code plugin, marketplace and server config |
 | `.cursor-plugin/plugin.json` | Grok Build plugin manifest |
+| `logo.png` | Logo for plugin listings |
 | `server.json` | Entry for the official MCP Registry |
 | `glama.json` | Glama maintainers |
 | `hermes/` | Hermes Agent plugin |

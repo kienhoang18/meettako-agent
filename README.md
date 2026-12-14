@@ -101,6 +101,10 @@ The plugin manifest is [`.cursor-plugin/plugin.json`](./.cursor-plugin/plugin.js
 
 meettako has not tested sign-in from Grok Build.
 
+## Cline
+
+Add meettako to Cline's MCP settings with the type `streamableHttp` and the URL `https://meettako.com/mcp`, then sign in. In Cline CLI run `cline mcp`, pick `meettako` and choose **Authorize OAuth**. [`llms-install.md`](./llms-install.md) has the steps Cline follows when it installs the server itself.
+
 ## Windsurf
 
 The server URL is `https://meettako.com/mcp`. The current Windsurf docs did not confirm the config file and keys for a remote server, so this section gives only the URL.
@@ -144,6 +148,7 @@ A write happens when the call returns. Nothing waits for your approval in meetta
 | `.claude-plugin/`, `.mcp.json` | Claude Code plugin, marketplace and server config |
 | `.cursor-plugin/plugin.json` | Grok Build plugin manifest |
 | `server.json` | Entry for the official MCP Registry |
+| `llms-install.md` | Install steps for Cline and other agents |
 | `glama.json` | Glama maintainers |
 | `hermes/` | Hermes Agent plugin |
 | `chatgpt/` | ChatGPT plugin source. Draft, not submitted. |

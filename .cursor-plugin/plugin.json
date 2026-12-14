@@ -6,6 +6,7 @@
     "name": "meettako"
   },
   "homepage": "https://meettako.com",
+  "logo": "logo.png",
   "repository": "https://github.com/kienhoang18/meettako-agent",
   "license": "MIT",
   "keywords": ["social-media", "scheduling", "tiktok", "instagram", "carousel", "mcp"],
